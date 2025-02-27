@@ -1,4 +1,4 @@
-### **Documenting the Challenges and Justification for Writing My Own Reinforcement Learning Code for NAO**
+### Documenting the Challenges and Justification for Writing My Own Reinforcement Learning Code for NAO
 ---
 
 ## Introduction
