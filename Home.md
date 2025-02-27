@@ -1,7 +1,7 @@
-### **Documenting the Challenges and Justification for Writing Our Own Reinforcement Learning Code for NAO**
+### **Documenting the Challenges and Justification for Writing My Own Reinforcement Learning Code for NAO**
 ---
 
-## **🔹 Introduction**
+## **Introduction**
 While attempting to use the `nao_rl` library for reinforcement learning on the NAO robot, we encountered numerous challenges. These challenges were primarily due to outdated dependencies, broken implementations, and poor maintainability. The issues required us to manually debug, rewrite, and adapt significant portions of the library. After extensive troubleshooting, we reached the conclusion that writing our own reinforcement learning code from scratch would be a more viable and scalable approach.
 
 This document outlines the **challenges faced**, the **fixes applied**, and the **justification for developing our own solution**.
