@@ -141,7 +141,7 @@ def select_active_joints(self, name_list):
 - `nao_rl` had **bad data structures**, requiring constant fixes.
 
 ---
-## **🔹 Final Justification for Writing Our Own RL Code**
+## **Final Justification for Writing Our Own RL Code**
 After facing multiple issues, it became clear that **modifying `nao_rl` was not worth the effort**. Our key justifications for **writing our own reinforcement learning code** are:
 
 1 **Python 2.7 is outdated and insecure.**  
